@@ -405,6 +405,9 @@ MigrationBackup/
 # Ionide (cross platform F# VS Code tools) working folder
 **/.ionide/
 
+# Codex local environment metadata
+.codex/
+
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 
