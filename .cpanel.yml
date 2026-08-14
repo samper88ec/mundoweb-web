@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/mundoweb/public_html/
+    - /usr/bin/rsync -av --exclude='.git' --exclude='.env' ./ $DEPLOYPATH
