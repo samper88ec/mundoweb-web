@@ -177,6 +177,7 @@ coverage*.xml
 coverage*.info
 
 # Visual Studio code coverage results
+*.codex
 *.coverage
 *.coveragexml
 
